@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jason Zeng</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+.mono{font-family:'JetBrains Mono',monospace}
+.nav a:hover{color:#7cffb2}
+.card{transition:transform .25s,border-color .25s;border:1px solid #1f2a36}
+.card:hover{transform:translateY(-6px);border-color:#7cffb2}
+.btn{transition:transform .2s}.btn:hover{transform:translateY(-2px)}
+.sweep{transform-origin:200px 200px;animation:spin 5s linear infinite}
+.blip{animation:ping 5s ease-in-out infinite}
+.mq{display:flex;width:max-content;animation:mq 28s linear infinite}
+@keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@keyframes ping{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.boot{display:inline-block;overflow:hidden;white-space:nowrap;vertical-align:bottom;width:23ch;animation:type .5s steps(23) both}
+.rise{animation:rise .6s .65s both}
+.xb,.rd{opacity:0;transition:opacity .35s}
+.radar{cursor:crosshair;transition:filter .3s}
+.radar:hover{filter:drop-shadow(0 0 18px rgba(124,255,178,.35))}
+.radar:hover .xb,.radar:hover .rd{opacity:1}
+.st1{transition:opacity .3s}.st2{opacity:0;transition:opacity .3s}
+.radar:hover .st1{opacity:0}.radar:hover .st2{opacity:1}
+@keyframes type{from{width:0}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@keyframes drive{from{top:7px}to{top:calc(100vh - 21px)}}
+@keyframes grow{from{height:0}to{height:100vh}}
+@supports (animation-timeline: scroll()){.car{animation:drive linear both;animation-timeline:scroll(root)}.fill{animation:grow linear both;animation-timeline:scroll(root)}}
+@media (prefers-reduced-motion: reduce){.sweep,.blip,.mq,.boot,.rise,.car,.fill{animation:none}}
+</style>
+
+</head>
+<body>
+
+
+<div style="background:#0a0e13;color:#e8edf2;font-family:'Space Grotesk',sans-serif;min-height:100vh;overflow-x:clip"><div style="position:sticky;top:0;z-index:100;height:0;pointer-events:none"><div style="position:absolute;left:14px;top:0;width:3px;height:100vh;background:#1f2a36"></div><div class="fill" style="position:absolute;left:14px;top:0;width:3px;height:0;background:#7cffb2"></div><div class="car" style="position:absolute;top:7px;left:10px;width:28px;height:14px;transform:rotate(90deg)"><svg viewBox="0 0 28 14" width="28" height="14" aria-hidden="true"><rect x="2" y="4" width="24" height="6" rx="2" fill="#7cffb2"></rect><rect x="9" y="1" width="10" height="5" rx="1.5" fill="#5ac8ff"></rect><circle cx="7" cy="10.5" r="2.5" fill="#0a0e13" stroke="#7cffb2" stroke-width="1.4"></circle><circle cx="21" cy="10.5" r="2.5" fill="#0a0e13" stroke="#7cffb2" stroke-width="1.4"></circle></svg></div></div>
+
+<div class="nav" style="max-width:1200px;margin:0 auto;padding:28px 32px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center">
+<div class="mono" style="font-size:15px;color:#7cffb2">Jason Zeng</div>
+<div style="display:flex;flex-wrap:wrap;gap:28px;font-size:15px;color:#9aa7b4">
+<a href="#about">About</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+</div>
+</div>
+
+<div style="max-width:1200px;margin:0 auto;padding:40px 32px 72px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:48px;align-items:center">
+<div>
+
+<div class="mono" style="font-size:14px;color:#7cffb2;margin-bottom:20px"><span class="boot">&gt; initializing lidar...</span></div><h1 class="rise" style="margin:0;font-size:clamp(44px,7vw,84px);line-height:1;font-weight:700;letter-spacing:-.03em">Jason<br>Zeng<span style="color:#7cffb2">.</span></h1>
+<p class="rise" style="margin:28px 0 0;font-size:20px;line-height:1.55;color:#9aa7b4;max-width:520px">Future electrical &amp; computer engineer. I build autonomous cars, original games, and write code that has to work at speed.</p>
+<div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:36px">
+<a class="btn" href="#work" style="background:#7cffb2;color:#0a0e13;padding:14px 26px;border-radius:999px;font-weight:700;font-size:15px">See my work</a>
+<a class="btn" href="#contact" style="border:1px solid #2c3a49;padding:14px 26px;border-radius:999px;font-size:15px">Get in touch</a>
+</div>
+</div>
+<div style="display:flex;justify-content:center">
+<svg class="radar" viewBox="0 0 400 430" style="width:100%;max-width:440px" role="img" aria-label="Animated lidar radar display">
+<defs><linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7cffb2" stop-opacity="0"></stop><stop offset="1" stop-color="#7cffb2" stop-opacity=".55"></stop></linearGradient></defs>
+<circle cx="200" cy="200" r="190" fill="#0d141b" stroke="#1f2a36"></circle>
+<circle cx="200" cy="200" r="140" fill="none" stroke="#1f2a36"></circle>
+<circle cx="200" cy="200" r="90" fill="none" stroke="#1f2a36"></circle>
+<circle cx="200" cy="200" r="40" fill="none" stroke="#1f2a36"></circle>
+<line x1="10" y1="200" x2="390" y2="200" stroke="#1f2a36"></line><line x1="200" y1="10" x2="200" y2="390" stroke="#1f2a36"></line>
+<g class="sweep"><path d="M200 200 L390 200 A190 190 0 0 0 355 92 Z" fill="url(#sw)" transform="rotate(-0 200 200)"></path><line x1="200" y1="200" x2="390" y2="200" stroke="#7cffb2" stroke-width="2"></line></g>
+<circle class="blip" cx="290" cy="130" r="6" fill="#5ac8ff"></circle>
+<circle class="blip" cx="120" cy="250" r="6" fill="#5ac8ff" style="animation-delay:1.6s"></circle>
+<circle class="blip" cx="250" cy="310" r="6" fill="#5ac8ff" style="animation-delay:3.2s"></circle>
+<g class="rd" font-family="JetBrains Mono, monospace" font-size="10" fill="#7cffb2"><text x="300" y="122">2.4 m</text><text x="130" y="242">2.0 m</text><text x="260" y="302">2.5 m</text></g><g class="xb" font-family="JetBrains Mono, monospace" font-size="10" fill="#7cffb2"><circle class="blip" cx="150" cy="110" r="5" fill="#5ac8ff" style="animation-delay:.8s"></circle><text x="160" y="104">2.2 m</text><circle class="blip" cx="320" cy="250" r="5" fill="#5ac8ff" style="animation-delay:2.4s"></circle><text x="330" y="244">2.7 m</text><circle class="blip" cx="95" cy="160" r="5" fill="#5ac8ff" style="animation-delay:4s"></circle><text x="105" y="154">2.5 m</text></g><circle cx="200" cy="200" r="7" fill="#7cffb2"></circle>
+<text class="st1" x="200" y="420" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#9aa7b4">LIDAR · RACECAR · LIVE</text><text class="st2" x="200" y="420" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#7cffb2">SCANNING · 6 OBJECTS</text>
+</svg>
+</div>
+</div>
+
+<div id="about" style="max-width:1200px;margin:0 auto;padding:96px 32px 40px"><div class="mono" style="font-size:13px;color:#7cffb2;letter-spacing:.12em">ABOUT ME</div><h2 style="margin:12px 0 44px;font-size:clamp(32px,5vw,52px);letter-spacing:-.02em">Hi, I’m Jason.</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:48px;align-items:center"><div style="font-size:19px;line-height:1.7;color:#9aa7b4"><p style="margin:0 0 20px">I’m a senior at Great Neck South High School headed toward electrical and computer engineering. I like building things that sense, decide, and move.</p><p style="margin:0 0 20px">Last summer I was Software Lead at MIT Beaver Works, where our team programmed an autonomous race car and took the Triple Crown. I also build original games in Unity and C#.</p><p style="margin:0">Away from the screen, I run cross country and track, volunteer with AYLUS, and compete in Pokémon UNITE.</p></div></div></div>
+<div id="work" style="max-width:1200px;margin:0 auto;padding:96px 32px 40px">
+<div class="mono" style="font-size:13px;color:#7cffb2;letter-spacing:.12em">SELECTED WORK</div>
+<h2 style="margin:12px 0 44px;font-size:clamp(32px,5vw,52px);letter-spacing:-.02em">Things I’ve built.</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px">
+<div class="card" style="background:#0d141b;border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:14px">
+<img src="media/car.jpg" alt="Our BWSI RACECAR with its lidar and LED display" style="width:100%;aspect-ratio:4 / 3;object-fit:cover;border-radius:12px"><div class="mono" style="font-size:12px;color:#5ac8ff">AUTONOMOUS · PYTHON</div>
+<h3 style="margin:0;font-size:26px">BWSI RACECAR</h3>
+<p style="margin:0;color:#9aa7b4;line-height:1.6;font-size:16px">Software Lead on a team of four at MIT Beaver Works, programming an autonomous race car. We took the Triple Crown: the Grand Prix, the time trial, and the coin challenge.</p>
+</div>
+<div class="card" style="background:#0d141b;border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:14px">
+<div class="mono" style="font-size:12px;color:#5ac8ff">GAME DEV · UNITY · C#</div>
+<h3 style="margin:0;font-size:26px">Dashbound</h3>
+<p style="margin:0;color:#9aa7b4;line-height:1.6;font-size:16px">An original 2D platformer built in Unity with C#, with custom mechanics and levels. I’ve also built an RPG with its own interactive gameplay systems.</p>
+</div>
+<div class="card" style="background:#0d141b;border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:14px">
+<div class="mono" style="font-size:12px;color:#5ac8ff">SIMULATION · PYTHON</div>
+<h3 style="margin:0;font-size:26px">Mini Grand Prix</h3>
+<p style="margin:0;color:#9aa7b4;line-height:1.6;font-size:16px">Built and tested autonomous controllers in simulation at the MIT Beaver Works Outreach Program, and won the Mini Grand Prix in Spring 2025.</p>
+</div>
+</div>
+</div>
+
+<div id="skills" style="max-width:1200px;margin:0 auto;padding:96px 32px 40px"><div class="mono" style="font-size:13px;color:#7cffb2;letter-spacing:.12em">SKILLS</div><h2 style="margin:12px 0 44px;font-size:clamp(32px,5vw,52px);letter-spacing:-.02em">Tools of the trade.</h2><div style="display:grid;gap:40px"><div><div style="font-size:20px;font-weight:500;margin-bottom:16px">Programming</div><div style="display:flex;flex-wrap:wrap;gap:12px"><span class="mono" style="border:1px solid #2c3a49;padding:10px 18px;border-radius:999px;font-size:14px">Python</span><span class="mono" style="border:1px solid #2c3a49;padding:10px 18px;border-radius:999px;font-size:14px">C#</span><span class="mono" style="border:1px solid #2c3a49;padding:10px 18px;border-radius:999px;font-size:14px">Unity</span><span class="mono" style="border:1px solid #2c3a49;padding:10px 18px;border-radius:999px;font-size:14px">Command line</span></div></div><div><div style="font-size:20px;font-weight:500;margin-bottom:16px">Robotics &amp; engineering</div><div style="display:flex;flex-wrap:wrap;gap:12px"><span class="mono" style="border:1px solid #2c3a49;padding:10px 18px;border-radius:999px;font-size:14px">Autonomous vehicles</span><span class="mono" style="border:1px solid #2c3a49;padding:10px 18px;border-radius:999px;font-size:14px">Sensor data analysis</span><span class="mono" style="border:1px solid #2c3a49;padding:10px 18px;border-radius:999px;font-size:14px">Simulation</span><span class="mono" style="border:1px solid #2c3a49;padding:10px 18px;border-radius:999px;font-size:14px">Game design</span></div></div><div><div style="font-size:20px;font-weight:500;margin-bottom:16px">Leadership &amp; communication</div><div style="display:flex;flex-wrap:wrap;gap:12px"><span class="mono" style="border:1px solid #2c3a49;padding:10px 18px;border-radius:999px;font-size:14px">Team leadership</span><span class="mono" style="border:1px solid #2c3a49;padding:10px 18px;border-radius:999px;font-size:14px">Public speaking</span><span class="mono" style="border:1px solid #2c3a49;padding:10px 18px;border-radius:999px;font-size:14px">Collaboration</span><span class="mono" style="border:1px solid #2c3a49;padding:10px 18px;border-radius:999px;font-size:14px">Customer service</span></div></div></div></div>
+<div id="experience" style="max-width:1200px;margin:0 auto;padding:96px 32px 40px"><div class="mono" style="font-size:13px;color:#7cffb2;letter-spacing:.12em">EXPERIENCE</div><h2 style="margin:12px 0 44px;font-size:clamp(32px,5vw,52px);letter-spacing:-.02em">Experience.</h2><h3 style="margin:0 0 20px;font-size:28px;font-weight:500;letter-spacing:-.01em">Work experience</h3><div style="display:grid;gap:0"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 40px;padding:28px 0;border-top:1px solid #1f2a36"><div class="mono" style="color:#5ac8ff">Summer 2026</div><div style="grid-column:span 2"><div style="font-size:22px;font-weight:500">Software Lead, MIT Beaver Works Summer Institute</div><div style="color:#9aa7b4;margin-top:8px;line-height:1.6">Engineered an autonomous vehicle in a rigorous, collaborative program in Boston.</div></div></div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 40px;padding:28px 0;border-top:1px solid #1f2a36"><div class="mono" style="color:#5ac8ff">2025 – 2026</div><div style="grid-column:span 2"><div style="font-size:22px;font-weight:500">526 Main Laundromat</div><div style="color:#9aa7b4;margin-top:8px;line-height:1.6">Employee. Completed 75+ hours helping customers, troubleshooting 40+ washers and dryers, handling transactions, and assisting with financial recordkeeping.</div></div></div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 40px;padding:28px 0;border-top:1px solid #1f2a36;border-bottom:1px solid #1f2a36"><div class="mono" style="color:#5ac8ff">2023 – now</div><div style="grid-column:span 2"><div style="font-size:22px;font-weight:500">AYLUS volunteer</div><div style="color:#9aa7b4;margin-top:8px;line-height:1.6">Cleaned local parks and tutored kids at the library, with 175+ service hours across parks, libraries, and mental health centers.</div></div></div></div><h3 style="margin:72px 0 20px;font-size:28px;font-weight:500;letter-spacing:-.01em">Academics</h3><div style="display:grid;gap:0"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 40px;padding:28px 0;border-top:1px solid #1f2a36"><div class="mono" style="color:#5ac8ff">2023 – 2027</div><div style="grid-column:span 2"><div style="font-size:22px;font-weight:500">Great Neck South High School</div><div style="color:#9aa7b4;margin-top:8px;line-height:1.6">Great Neck, NY. AP coursework includes Computer Science A, Calculus AB, Physics 1, and Statistics.</div></div></div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 40px;padding:28px 0;border-top:1px solid #1f2a36"><div class="mono" style="color:#5ac8ff">2027 – 2031</div><div style="grid-column:span 2"><div style="font-size:22px;font-weight:500">Carnegie Mellon University</div><div style="color:#9aa7b4;margin-top:8px;line-height:1.6">Planning to major in Electrical &amp; Computer Engineering.</div></div></div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 40px;padding:28px 0;border-top:1px solid #1f2a36"><div class="mono" style="color:#5ac8ff">Summer 2025</div><div style="grid-column:span 2"><div style="font-size:22px;font-weight:500">Boston University, Intro to Management</div><div style="color:#9aa7b4;margin-top:8px;line-height:1.6">Learned about economic systems, business organization, and finance, and drafted a business plan for a Boston electronics company.</div></div></div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 40px;padding:28px 0;border-top:1px solid #1f2a36"><div class="mono" style="color:#5ac8ff">Summer 2025</div><div style="grid-column:span 2"><div style="font-size:22px;font-weight:500">LAJF TELE Program</div><div style="color:#9aa7b4;margin-top:8px;line-height:1.6">Selected participant. Trained in leadership, public speaking, and formal communication.</div></div></div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 40px;padding:28px 0;border-top:1px solid #1f2a36;border-bottom:1px solid #1f2a36"><div class="mono" style="color:#5ac8ff">Spring 2025</div><div style="grid-column:span 2"><div style="font-size:22px;font-weight:500">MIT Beaver Works Outreach Program</div><div style="color:#9aa7b4;margin-top:8px;line-height:1.6">Learned Python, the command line, and sensor data analysis, and built autonomous controllers in simulation.</div></div></div></div><h3 style="margin:72px 0 20px;font-size:28px;font-weight:500;letter-spacing:-.01em">Projects</h3><div style="display:grid;gap:0"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 40px;padding:28px 0;border-top:1px solid #1f2a36;border-bottom:1px solid #1f2a36"><div class="mono" style="color:#5ac8ff">2024 – now</div><div style="grid-column:span 2"><div style="font-size:22px;font-weight:500">Dashbound: 2D Platformer</div><div style="color:#9aa7b4;margin-top:8px;line-height:1.6">An original 2D platformer built in Unity with C#, with custom mechanics, levels, and interactive gameplay.</div></div></div></div></div>
+
+<div id="gallery" style="max-width:1200px;margin:0 auto;padding:96px 32px 40px"><div class="mono" style="font-size:13px;color:#7cffb2;letter-spacing:.12em">GALLERY</div><h2 style="margin:12px 0 44px;font-size:clamp(32px,5vw,52px);letter-spacing:-.02em">In the lab.</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;margin-bottom:24px"><div><div class="mono" style="margin-bottom:12px;font-size:13px;color:#9aa7b4;text-align:center">GRAND PRIX RUN</div><video src="media/grandprix.mp4" poster="media/grandprix-poster.jpg" controls="" playsinline="" preload="metadata" aria-label="Grand Prix run" style="width:100%;aspect-ratio:16 / 10;object-fit:contain;border-radius:16px;background:#000"></video></div><div><div class="mono" style="margin-bottom:12px;font-size:13px;color:#9aa7b4;text-align:center">TIME TRIAL RUN</div><video src="media/timetrial.mp4" poster="media/timetrial-poster.jpg" controls="" playsinline="" preload="metadata" aria-label="Time trial run" style="width:100%;aspect-ratio:16 / 10;object-fit:contain;border-radius:16px;background:#000"></video></div></div></div>
+<div id="contact" style="max-width:1200px;margin:0 auto;padding:96px 32px 72px;text-align:center">
+<h2 style="margin:0;font-size:clamp(36px,6vw,68px);letter-spacing:-.03em;line-height:1.05">Let’s build something<span style="color:#7cffb2">.</span></h2>
+<p style="margin:20px auto 36px;color:#9aa7b4;font-size:19px;max-width:520px;line-height:1.55">Interested in robotics, internships, and engineering projects. Say hello.</p>
+<a class="btn" href="mailto:jzeng7374@gmail.com" style="display:inline-block;background:#7cffb2;color:#0a0e13;padding:16px 32px;border-radius:999px;font-weight:700">jzeng7374@gmail.com</a><div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:32px"><a class="btn" href="https://github.com/JasonZ204" style="border:1px solid #2c3a49;padding:12px 22px;border-radius:999px;font-size:15px">GitHub</a><a class="btn" href="https://www.instagram.com/jasonz.204/" style="border:1px solid #2c3a49;padding:12px 22px;border-radius:999px;font-size:15px">Instagram</a><a class="btn" href="https://app.joinhandshake.com/profiles/accbzc" style="border:1px solid #2c3a49;padding:12px 22px;border-radius:999px;font-size:15px">Handshake</a><a class="btn" href="https://www.linkedin.com/in/jason-zeng-100b66345/" style="border:1px solid #2c3a49;padding:12px 22px;border-radius:999px;font-size:15px">LinkedIn</a><a class="btn" href="https://docs.google.com/document/d/10xfWi0QLAWLuU-znUEbKgpi0kdosR0LgHOYjIymkMo0/edit?usp=sharing" style="border:1px solid #2c3a49;padding:12px 22px;border-radius:999px;font-size:15px">Resume</a></div>
+</div>
+<div class="mono" style="text-align:center;padding:24px;font-size:12px;color:#9aa7b4;border-top:1px solid #1f2a36">© 2026 Jason Zeng. All rights reserved.</div>
+
+</div>
+
+</body>
+</html>
